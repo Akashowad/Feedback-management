@@ -1,0 +1,4 @@
+data/*.db
+*.log
+node_modules/
+.env

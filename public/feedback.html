@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback | Event Feedback Management System</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="/">Event Feedback</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/events.html">Events</a>
+        <a class="active" href="/feedback.html">Feedback</a>
+        <a href="/reviews.html">Reviews</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-heading">
+      <p class="eyebrow">Feedback</p>
+      <h1>Share your event experience</h1>
+      <p>Submit feedback and review responses that are stored by the backend.</p>
+    </section>
+
+    <section class="feedback-layout">
+      <form class="feedback-form" id="feedbackForm" novalidate>
+        <div id="formMessage" class="message" aria-live="polite"></div>
+
+        <label for="eventName">Event</label>
+        <select id="eventName" name="event_name" required>
+          <option value="">Select an event</option>
+        </select>
+
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="rating">Rating</label>
+        <select id="rating" name="rating" required>
+          <option value="">Select rating</option>
+          <option value="5">5 - Excellent</option>
+          <option value="4">4 - Good</option>
+          <option value="3">3 - Average</option>
+          <option value="2">2 - Needs improvement</option>
+          <option value="1">1 - Poor</option>
+        </select>
+
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="5" placeholder="Write your feedback..." required></textarea>
+
+        <button class="button primary" type="submit">Submit Feedback</button>
+      </form>
+
+      <section class="feedback-panel" aria-labelledby="feedbackTitle">
+        <div class="panel-heading">
+          <h2 id="feedbackTitle">Latest feedback</h2>
+          <a class="button secondary small" href="/reviews.html">Open Reviews</a>
+        </div>
+        <div id="feedbackList" class="feedback-list" aria-live="polite">
+          <article class="empty-state">Loading feedback...</article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Feedback is validated, saved, and displayed through the backend API.</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

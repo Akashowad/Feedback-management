@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews | Event Feedback Management System</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="/">Event Feedback</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/events.html">Events</a>
+        <a href="/feedback.html">Feedback</a>
+        <a class="active" href="/reviews.html">Reviews</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-heading">
+      <p class="eyebrow">Reviews</p>
+      <h1>Submitted event feedback</h1>
+      <p>Review stored feedback, average rating, and event participation summary.</p>
+    </section>
+
+    <section class="stats-grid" aria-label="Feedback statistics">
+      <article class="stat-card">
+        <span id="totalFeedback">0</span>
+        <p>Total feedback</p>
+      </article>
+      <article class="stat-card">
+        <span id="averageRating">0/5</span>
+        <p>Average rating</p>
+      </article>
+      <article class="stat-card">
+        <span id="topEvent">No data</span>
+        <p>Most reviewed event</p>
+      </article>
+    </section>
+
+    <section class="feedback-panel full-width" aria-labelledby="reviewsTitle">
+      <div class="panel-heading">
+        <h2 id="reviewsTitle">All reviews</h2>
+        <button class="button secondary small" id="refreshFeedback" type="button">Refresh</button>
+      </div>
+      <div id="feedbackList" class="feedback-list" aria-live="polite">
+        <article class="empty-state">Loading feedback...</article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Reviews are fetched from the backend and stored in SQLite.</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

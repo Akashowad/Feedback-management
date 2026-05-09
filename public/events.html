@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | Event Feedback Management System</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="/">Event Feedback</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a class="active" href="/events.html">Events</a>
+        <a href="/feedback.html">Feedback</a>
+        <a href="/reviews.html">Reviews</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-heading">
+      <p class="eyebrow">Events</p>
+      <h1>Upcoming sample events</h1>
+      <p>Choose one of these events when submitting feedback.</p>
+    </section>
+
+    <section class="event-grid" id="eventsList" aria-live="polite">
+      <article class="empty-state">Loading events...</article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Use the feedback page after attending an event.</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
